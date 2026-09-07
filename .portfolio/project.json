@@ -1,0 +1,30 @@
+{
+	"$schema": "https://vkrishna04.me/schemas/project-manifest.schema.json",
+	"manifestVersion": 2,
+	"tagline": "A cosmic-horror Zalgo generator: corrupt text, then purify it.",
+	"summary": "A Lovecraft-themed web tool that corrupts text with Unicode combining characters and cleanses it back. Adjustable chaos from 1 to 100, live preview, one-click copy, and a purification mode that strips the Zalgo marks out again, all served as an installable PWA on Cloudflare Pages. An actual weekend project, and a really fun one.",
+	"status": "complete",
+	"icon": "FaSkullCrossbones",
+	"readme": true,
+	"technologies": [
+		"JavaScript",
+		"Cloudflare Pages",
+		"PWA"
+	],
+	"tags": [
+		"fun",
+		"unicode",
+		"zalgo",
+		"pwa",
+		"weekend-project"
+	],
+	"highlights": [
+		"Corruption intensity runs 1 to 100, and capital letters take extra combining marks.",
+		"Purification strips the Unicode marks back out, with an auto-clean mode.",
+		"Installable PWA with a live API health endpoint on Cloudflare Pages."
+	],
+	"links": {
+		"repo": "https://github.com/Life-Experimentalist/Eldritchify",
+		"live": "https://eldritchify.vkrishna04.me"
+	}
+}
