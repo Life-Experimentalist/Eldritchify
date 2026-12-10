@@ -1,0 +1,10 @@
+# Eldritchify
+
+> Eldritchify is a cosmic horror themed web tool that corrupts text with Unicode combining characters (Zalgo text) and cleans it back.
+
+You can adjust how strong the corruption is, preview it live and copy the result in one click. Purification mode strips the combining marks out again. It is an installable web app served on Cloudflare Pages.
+
+## Links
+
+- [Live site](https://eldritchify.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/Eldritchify)
